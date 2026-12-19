@@ -1,0 +1,49 @@
+Production
+ 
+http://192.168.1.175:2040/prod/lglcm/
+ 
+Backup Link -> http://192.168.1.30:2028/prod/lglcm/
+ 
+ 
+OJT
+ 
+http://192.168.1.187:2030/ojt/lglcm/
+ 
+Backup Link -> http://192.168.1.187:2030/ojt/lglcm/
+ 
+ 
+ 
+ 
+ 
+Force logout 
+SAouth africa -> http://152.52.70.18:9002/admin/manuallylogout?logoutUsers=1001&ApproveFlag=0
+ 
+ 
+http://152.52.70.18:2128/prod/WGM/lglcm/ContactSure/
+ 
+Http://152.52.70.18:2128/prod/WGM/lglcm/ContactSure/
+ 
+http://27.107.35.186:2128/prod/WGM/lglcm/ContactSure/
+
+
+Undefined
+Digital Marketing
+Email Verification
+MIS
+OJT
+Operations
+Operations_Management
+Quality Assurance
+Quality Control
+Training
+Training (L&D)
+Induction Loss
+Sales
+Demand Generation Executive (DGE)
+
+
+IN manager under team leader jar lead engage marala engaged report lead madhe yeta nhi 
+
+IN manager under [agent ,OPS ] jar lead engage marala engaged report lead madhe yeta nhi 
+
+
